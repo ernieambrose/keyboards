@@ -23,7 +23,7 @@ Don't hand-edit `launcher-keymap.json`. It carries an MD5 checksum that Launcher
 - The top row stays cyan on every layer, marking the macOS keys that work everywhere.
 - Layer 4 holds RGB controls and `QK_BOOT` (enter bootloader to flash).
 
-To build: copy `custom_rgb/` into the KB16's `keymaps/` folder in a `qmk_firmware` checkout, then run `qmk compile -kb doio/kb16/<rev> -km custom_rgb`. Compiled `.bin` files don't go in this repo.
+To build: copy `custom_rgb/` into the KB16's `keymaps/` folder in a `qmk_firmware` checkout, then run `qmk compile -kb doio/kb16/rev2 -km custom_rgb`. Compiled `.bin` files don't go in this repo.
 
 ## macOS key actions
 
