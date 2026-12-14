@@ -7,7 +7,7 @@ One folder per device:
 | Folder | Device | File | Load with |
 |---|---|---|---|
 | `doio-megalodon/` | DOIO Megalodon (KB16-01) macropad | `via-layout.json` | [VIA](https://usevia.app): Save + Load > Load |
-| `keychron-k5-max/` | Keychron K5 Max RGB | `launcher-keymap.json` | [Keychron Launcher](https://launcher.keychron.com): Keymap > Import |
+| `keychron-k5-max/` | Keychron K5 Max RGB | `launcher-keymap.json` | [Keychron Launcher](https://launcher.keychron.com): import keymap |
 
 To update: export from the tool, overwrite the file in the device's folder, commit.
 
