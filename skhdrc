@@ -1,0 +1,3 @@
+ctrl + alt + cmd - 0x2A : osascript ~/Projects/keyboards/toggle-hide.applescript
+f18 : open -a "Music"
+f19 : osascript ~/Projects/keyboards/toggle-favorite.applescript
